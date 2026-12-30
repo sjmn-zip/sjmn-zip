@@ -15,7 +15,7 @@ class Jaemin:
 
 ---
 
-## 📊 Contributions
+## Contributions
 
 ![3D Contribution Graph](./profile-3d-contrib/profile-gitblock.svg)
 
